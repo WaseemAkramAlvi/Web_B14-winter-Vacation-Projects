@@ -1,0 +1,28 @@
+# Credentials and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+config.local.php
+
+# Local/server data and logs
+*.log
+*.sqlite
+*.sqlite3
+*.db
+uploads/
+private-data/
+database/real-data/
+*.sql.gz
+
+# Dependencies and editor/system files
+node_modules/
+vendor/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
